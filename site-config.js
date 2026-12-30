@@ -1,7 +1,8 @@
 // Business details: edit here. Leave unconfirmed details empty.
 window.NORTHLINE = {
-  phone: '+16199537761',
-  phoneDisplay: '(619) 953-7761',
+  phone: '+13014445670',
+  whatsapp: '+16199537761',
+  phoneDisplay: '(301) 444-5670',
   startingPrice: '350',
   primaryContact: 'sms', // sms | whatsapp | call
   serviceArea: '',

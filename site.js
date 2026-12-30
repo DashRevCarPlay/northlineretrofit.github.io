@@ -1,7 +1,7 @@
 (() => {
   const c = window.NORTHLINE;
   if (!c) return;
-  const digits = c.phone.replace(/\D/g, '');
+  const digits = c.whatsapp.replace(/\D/g, '');
   const sms = `sms:${c.phone}?body=${encodeURIComponent(c.enquiry)}`;
   const whatsapp = `https://wa.me/${digits}?text=${encodeURIComponent(c.enquiry)}`;
   const call = `tel:${c.phone}`;

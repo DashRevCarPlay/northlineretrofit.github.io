@@ -1,6 +1,6 @@
 'use strict';
 // Shared editable business details. No analytics, network form submission or storage.
-const NORTHLINE = { phone: '+16199537761' };
+const NORTHLINE = { phone: '+13014445670', whatsapp: '+16199537761' };
 const VEHICLE_CATALOG = window.NORTHLINE_VEHICLES?.makes || [];
 const OTHER_VEHICLE = 'Other / not sure';
 function fillMakes(select) {
@@ -49,7 +49,7 @@ function vehicleDescription(container) {
 function setContactLinks(container, message) {
   const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   container.querySelector('[data-sms]').href = `sms:${NORTHLINE.phone}${isApple ? '&' : '?'}body=${encodeURIComponent(message)}`;
-  container.querySelector('[data-whatsapp]').href = `https://wa.me/${NORTHLINE.phone.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
+  container.querySelector('[data-whatsapp]').href = `https://wa.me/${NORTHLINE.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
   container.dataset.message = message;
 }
 async function copyMessage(message, status) {
